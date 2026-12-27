@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 172" fill="none">
+  <title>The Blue Hour Quartet concert print</title>
+  <rect width="400" height="172" fill="#16394b"/>
+  <circle cx="114" cy="101" r="78" fill="#ff7446"/>
+  <g stroke="#f9ca75" stroke-width=".8" opacity=".8">
+    <circle cx="114" cy="101" r="87"/>
+    <circle cx="114" cy="101" r="94"/>
+    <circle cx="114" cy="101" r="101"/>
+    <circle cx="114" cy="101" r="108"/>
+    <circle cx="114" cy="101" r="115"/>
+  </g>
+  <path d="M0 91Q80 110 154 92T400 24V172H0" fill="#268888"/>
+  <path d="M0 130C79 59 198 168 400 71V172H0" fill="#125362"/>
+  <path d="M0 143C90 109 197 185 400 106V172H0" fill="#102d3e"/>
+  <g transform="translate(244 113) rotate(21)">
+    <path d="M0-66C-36-77-60-52-58-25C-38-31-30 10-61 9C-103 66-52 102 0 102S103 66 61 9C30 10 38-31 58-25C60-52 36-77 0-66" fill="#ffc066"/>
+    <path d="M0-62C-29-75-56-50-53-30C-35-31-23 13-58 13C-95 65-47 98 0 98S95 65 58 13C23 13 35-31 53-30C56-50 29-75 0-62" fill="#d64d31"/>
+    <path d="M-16 13L-8-150H8L16 13Z" fill="#102d3e"/>
+    <path d="M-22 37Q0 32 22 37L22 43Q0 38-22 43Z" fill="#ffdc91"/>
+    <path d="M-21 60Q0 56 21 60L10 110H-10Z" fill="#102d3e"/>
+    <path d="M-5-150L-13 65M-1.5-150L-4 65M1.5-150L4 65M5-150L13 65" stroke="#ffebbe" stroke-width="1.2"/>
+    <path id="f" d="M-34 14C-41 13-36 4-30 9C-24 15-44 30-37 38C-33 41-30 33-36 34" stroke="#102d3e" stroke-width="3"/>
+    <use href="#f" transform="scale(-1 1)"/>
+  </g>
+  <g fill="#ffebbe">
+    <path id="star" d="M0-13Q0 0 9 0Q0 0 0 13Q0 0-9 0Q0 0 0-13" transform="translate(77 57)"/>
+    <use href="#star" x="263" y="-21"/>
+    <use href="#star" x="284" y="26"/>
+    <use href="#star" x="58" y="16"/>
+    <circle cx="319" cy="19" r="2.4"/><circle cx="95" cy="34" r="2.4"/>
+    <circle cx="159" cy="54" r="2.4"/><circle cx="380" cy="67" r="2.4"/>
+  </g>
+  <g stroke="#ffcd79" stroke-width="1.8">
+    <path id="score" d="M-8 112C61 19 78 224 184 135"/>
+    <use href="#score" y="6"/><use href="#score" y="12"/>
+    <use href="#score" y="18"/><use href="#score" y="24"/>
+  </g>
+</svg>
