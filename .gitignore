@@ -1,0 +1,28 @@
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+application-local.*
+*.jks
+*.p12
+*.pem
+*.key
+
+# Generated output
+target/
+node_modules/
+dist/
+coverage/
+*.log
+*.tsbuildinfo
+.vite/
+
+# Editor and OS metadata
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+.DS_Store
+Thumbs.db
